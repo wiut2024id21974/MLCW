@@ -1,0 +1,30 @@
+# Raw data (too large for GitHub, >100 MB) - downloaded via script, see README
+data/raw/
+data/*.zip
+
+# Coursework brief (university document, not part of the solution)
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.egg-info/
+
+
+# personal study notes, not part of the submission
+explanation/
+
+# planning notes, not part of the solution
+docs/

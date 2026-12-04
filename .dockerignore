@@ -1,0 +1,14 @@
+.venv
+.git
+.pytest_cache
+data/raw
+notebooks
+explanation
+report
+docs
+tests
+**/__pycache__
+**/.ipynb_checkpoints
+*.pdf
+*.docx
+*.zip
