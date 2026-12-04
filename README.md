@@ -8,7 +8,7 @@ Program (IHP) will find an application eligible, using only the information that
 moment of submission. The idea is that such a score can help to review likely-eligible households
 first. The model does not reject anyone, it only orders the queue.
 
-Live app: [insert after deployment]
+Live app: https://fema-ihp-21974.streamlit.app/
 
 ## Main results (test set)
 
